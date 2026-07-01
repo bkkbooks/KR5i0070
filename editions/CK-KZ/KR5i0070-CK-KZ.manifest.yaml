@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR5i0070/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5i0070/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 伍真人丹道九篇
+  date: '2015-08-29 17:55:26.461188'
+  source:
+    repository: kanripo
+    path: KR5i0070
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0070_001-CK-KZ.yaml, hash: 'sha256:4e53326f9448020b93cc4514c8a500201e7b09ad0ef238ca6021a156f0c1adb0'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0070_001-CK-KZ.markers.yaml, hash: 'sha256:c4ee17df3b725edee238e9b4bd863ab601b4e2b0d11c4d2da59177e805f7e8a0'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: CK-KZ_KR5i0070_01p020a
+    span:
+    - body
+    - 0
+    - 7530
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:801e1124c078012f399a054626db30055f53357a080a586612e602f01d31cb19
